@@ -34,7 +34,7 @@ dependencies:
 type: application
 
 # Versions follow Semantic Versioning (https://semver.org/)
-version: 0.2.87
+version: 0.2.88
 
 # https://github.com/ghostfolio/ghostfolio/releases
-appVersion: "3.101.0"
+appVersion: "3.103.0"
